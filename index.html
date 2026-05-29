@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ajedrez Basico</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='25' font-size='25'%3E%E2%99%9F%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="board-wrap" aria-label="Tablero de ajedrez">
+        <div class="topbar">
+          <div>
+            <p class="eyebrow">Partida local</p>
+            <h1>Ajedrez Basico</h1>
+          </div>
+          <button id="flipBtn" class="icon-btn" type="button" title="Girar tablero" aria-label="Girar tablero">
+            ⇅
+          </button>
+        </div>
+
+        <div id="board" class="board" aria-label="Tablero"></div>
+      </section>
+
+      <aside class="side">
+        <section class="panel">
+          <div class="status-row">
+            <span id="turnBadge" class="turn-badge white">Blancas</span>
+            <span id="stateText" class="state-text">Mueven blancas</span>
+          </div>
+          <div class="actions">
+            <button id="newBtn" type="button">Nueva partida</button>
+            <button id="undoBtn" type="button">Deshacer</button>
+          </div>
+        </section>
+
+        <section class="panel captures">
+          <h2>Capturadas</h2>
+          <div class="capture-grid">
+            <div>
+              <span class="label">Blancas</span>
+              <div id="capturedWhite" class="pieces"></div>
+            </div>
+            <div>
+              <span class="label">Negras</span>
+              <div id="capturedBlack" class="pieces"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel moves-panel">
+          <h2>Movimientos</h2>
+          <ol id="moves" class="moves"></ol>
+        </section>
+      </aside>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
